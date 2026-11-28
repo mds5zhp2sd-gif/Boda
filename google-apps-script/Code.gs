@@ -132,7 +132,6 @@ function prepararResumen(libro) {
     ['Hotel · habitación DUI (individual)', '=COUNTIF(' + rango('hotel') + ',"Sí, habitación DUI*")'],
     ['Hotel · doble + cama supletoria', '=COUNTIF(' + rango('hotel') + ',"Sí, doble + cama supletoria*")'],
     ['Hotel · habitación familiar', '=COUNTIF(' + rango('hotel') + ',"Sí, habitación familiar*")'],
-    ['Llamarán ellos al hotel', '=COUNTIF(' + rango('hotel') + ',"Llamaré yo*")'],
     ['', ''],
     ['Con alergias o intolerancias', '=COUNTIFS(' + rango('asistencia') + ',"Sí",' + rango('alergias') + ',"<>",' + rango('alergias') + ',"<>Ninguna")'],
     ['Sin marisco (cambiar por pescado)', '=COUNTIF(' + rango('alergias') + ',"*Sin marisco*")'],
