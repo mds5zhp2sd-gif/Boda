@@ -193,12 +193,14 @@ window.BODA_CONFIG = {
     tarifas: [
       { tipo: "Habitación doble", precio: "156 € / noche", detalle: "Desayuno incluido." },
       { tipo: "Habitación DUI (doble de uso individual)", precio: "135 € / noche", detalle: "Desayuno incluido. Ideal si vienes solo y quieres tu propia habitación." },
+      { tipo: "Habitación doble + cama supletoria", precio: "174,50 € / noche", detalle: "Desayuno incluido. Para 2 adultos y 1 niño (20 m²)." },
+      { tipo: "Habitación familiar", precio: "232 € / noche", detalle: "Desayuno incluido. Para 2 adultos y 2 niños, o si preferís más espacio (30 m², con 1 o 2 camas principales y 2 supletorias)." },
     ],
     // Bloques de información del desplegable. Cada uno con título (opcional) y texto.
     notas: [
       {
         titulo: "Cómo reservar",
-        texto: "Podemos bloquearos la habitación nosotros: indícalo en el formulario de confirmación. También podéis llamar al hotel sin problema diciendo nuestros nombres y la fecha de la boda, y os lo cuentan todo. El bloqueo es sin coste hasta 3 meses antes de la boda; después, en caso de cancelación, hay que abonarla.",
+        texto: "La tarifa especial se mantiene hasta agotar disponibilidad, y las habitaciones familiares son muy poquitas. Por eso necesitamos saberlo cuanto antes para poder cerrarlas: indícalo en el formulario de confirmación y nosotros os la bloqueamos. También podéis llamar al hotel sin problema diciendo nuestros nombres y la fecha de la boda, y os lo cuentan todo. El bloqueo es sin coste hasta 3 meses antes de la boda; después, en caso de cancelación, hay que abonarla.",
       },
       {
         titulo: "Check-in",
@@ -269,6 +271,8 @@ window.BODA_CONFIG = {
         { valor: "No, gracias" },
         { valor: "Sí, habitación doble (156 €/noche)", reserva: true, doble: true },
         { valor: "Sí, habitación DUI, individual (135 €/noche)", reserva: true },
+        { valor: "Sí, doble + cama supletoria (174,50 €/noche)", reserva: true, doble: true },
+        { valor: "Sí, habitación familiar (232 €/noche)", reserva: true, doble: true },
         { valor: "Llamaré yo al hotel" },
       ],
       noches: "¿Qué noches?",
@@ -278,7 +282,7 @@ window.BODA_CONFIG = {
         "Sábado 28 y domingo 29",
         "Viernes 27, sábado 28 y domingo 29",
       ],
-      comparte: "¿Con quién compartes la habitación? (nombre y apellidos)",
+      comparte: "¿Con quién compartes la habitación? (nombres y apellidos)",
     },
 
     boton: "Confirmar participación",
