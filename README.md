@@ -112,7 +112,7 @@ Mientras `urlGoogleSheets` tenga el texto de ejemplo, el formulario funciona en 
 
 Columnas: Fecha de envío · Nombre y apellidos · Asistencia · Alergias o intolerancias · Transporte · Hotel · Noches de hotel · Comparte habitación con · Mensaje.
 
-La pregunta del hotel desaparece sola del formulario a partir de `confirmacion.hotel.fechaLimite` (31/12/2026). Las tarifas y la información del hotel se cambian en `config.js → alojamiento`.
+La pregunta del hotel desaparece sola del formulario a partir de `confirmacion.hotel.fechaLimite` (31/01/2027). Las tarifas y la información del hotel se cambian en `config.js → alojamiento`.
 
 Cada invitado confirma por sí mismo (no hay campo de acompañantes): una fila por persona.
 

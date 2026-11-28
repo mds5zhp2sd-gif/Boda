@@ -198,7 +198,7 @@ window.BODA_CONFIG = {
     notas: [
       {
         titulo: "Cómo reservar",
-        texto: "Podemos bloquearos la habitación nosotros: indícalo en el formulario de confirmación antes del 31 de diciembre de 2026. También podéis llamar al hotel sin problema diciendo nuestros nombres y la fecha de la boda, y os lo cuentan todo. El bloqueo es sin coste hasta 3 meses antes de la boda; después, en caso de cancelación, hay que abonarla.",
+        texto: "Podemos bloquearos la habitación nosotros: indícalo en el formulario de confirmación antes del 31 de enero de 2027. También podéis llamar al hotel sin problema diciendo nuestros nombres y la fecha de la boda, y os lo cuentan todo. El bloqueo es sin coste hasta 3 meses antes de la boda; después, en caso de cancelación, hay que abonarla.",
       },
       {
         titulo: "Check-in",
@@ -261,9 +261,9 @@ window.BODA_CONFIG = {
     // Desaparece sola del formulario a partir de fechaLimite.
     hotel: {
       activo: true,
-      fechaLimite: "2026-12-31T23:59:59+01:00",
+      fechaLimite: "2027-01-31T23:59:59+01:00",
       pregunta: "¿Quieres que te reservemos habitación en el hotel abba Playa Gijón?",
-      ayuda: "La bloqueamos nosotros sin coste si nos lo dices antes del 31 de diciembre de 2026. Tienes las tarifas y la información en el apartado «Alojamiento».",
+      ayuda: "La bloqueamos nosotros sin coste si nos lo dices antes del 31 de enero de 2027. Tienes las tarifas y la información en el apartado «Alojamiento».",
       // reserva: true → pregunta las noches. doble: true → pregunta con quién se comparte.
       opciones: [
         { valor: "No, gracias" },
