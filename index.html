@@ -227,12 +227,13 @@
             <input id="alergiasOtra" name="alergiasOtra" type="text" maxlength="300" data-placeholder="confirmacion.campos.alergiasOtra">
           </div>
 
-          <div id="campo-transporte" class="campo campo--opciones campo--transporte" role="radiogroup" aria-labelledby="etiqueta-transporte">
+          <div id="campo-transporte" class="campo campo--opciones campo--transporte" role="radiogroup" aria-labelledby="etiqueta-transporte" aria-describedby="ayuda-transporte">
             <img class="campo__icono" data-src="confirmacion.iconos.transporte" alt="" width="29" height="27">
-            <span id="etiqueta-transporte" class="campo__etiqueta" data-texto="confirmacion.campos.transporte">¿Necesitas transporte o irás en coche?</span>
+            <span id="etiqueta-transporte" class="campo__etiqueta" data-texto="confirmacion.campos.transporte">¿Tienes cómo ir de la capilla al cóctel (hotel abba)?</span>
+            <p id="ayuda-transporte" class="campo__ayuda" data-texto="confirmacion.campos.transporteAyuda"></p>
             <div class="campo__opciones">
-              <label><input type="radio" name="transporte" value="Necesito transporte"> <span data-texto="confirmacion.campos.transporteSi">Necesito transporte</span></label>
-              <label><input type="radio" name="transporte" value="Iré en coche"> <span data-texto="confirmacion.campos.transporteNo">Iré en coche</span></label>
+              <label><input type="radio" name="transporte" value="Iré en coche"> <span data-texto="confirmacion.campos.transporteNo">Sí, iré en coche (mío o de alguien)</span></label>
+              <label><input type="radio" name="transporte" value="Necesito transporte"> <span data-texto="confirmacion.campos.transporteSi">No tengo cómo ir</span></label>
             </div>
           </div>
 

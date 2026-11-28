@@ -241,9 +241,11 @@ window.BODA_CONFIG = {
       asistenciaNo: "No",
       alergias: "Alergias o intolerancias (puedes marcar varias)",
       alergiasOtra: "¿Cuál? Escribe aquí tu alergia o intolerancia",
-      transporte: "¿Necesitas transporte o irás en coche?",
-      transporteSi: "Necesito transporte",
-      transporteNo: "Iré en coche",
+      // En la hoja se guarda "Iré en coche" / "Necesito transporte" (lo cuenta el Resumen)
+      transporte: "¿Tienes cómo ir de la capilla al cóctel (hotel abba)?",
+      transporteAyuda: "La mayoría irá en coche. Si no tienes cómo ir, dínoslo y lo organizamos.",
+      transporteNo: "Sí, iré en coche (mío o de alguien)",
+      transporteSi: "No tengo cómo ir",
       mensaje: "Mensaje (opcional)",
     },
 
@@ -268,7 +270,7 @@ window.BODA_CONFIG = {
       ayuda: "La bloqueamos nosotros sin coste. Tienes las tarifas y la información en el apartado «Alojamiento».",
       // reserva: true → pregunta las noches. doble: true → pregunta con quién se comparte.
       opciones: [
-        { valor: "No, gracias" },
+        { valor: "No, gracias, ya busco yo por mi cuenta" },
         { valor: "Sí, habitación doble (156 €/noche)", reserva: true, doble: true },
         { valor: "Sí, habitación DUI, individual (135 €/noche)", reserva: true },
         { valor: "Sí, doble + cama supletoria (174,50 €/noche)", reserva: true, doble: true },
